@@ -37,7 +37,9 @@
     ".next-flare/types/**/*.ts",
     ".next-flare/dev/types/**/*.ts",
     ".next-night/types/**/*.ts",
-    ".next-night/dev/types/**/*.ts"
+    ".next-night/dev/types/**/*.ts",
+    ".next-concepts/types/**/*.ts",
+    ".next-concepts/dev/types/**/*.ts"
   ],
   "exclude": [
     "node_modules"

@@ -309,3 +309,6 @@ INQUIRY_WEBHOOK_URL=http://localhost:4010/hook npm start
 ```
 
 Point it at any JSON endpoint. Without it, the forms say "Your details weren't sent".
+
+## Delegation
+When handing work to a subagent, use the `worker` agent instead of `fork`, unless the task needs this conversation's full context.
